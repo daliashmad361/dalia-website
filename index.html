@@ -16,7 +16,6 @@ body {
     background-image: url("Ddd.jpg");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
 }
 
 /* صندوق المحتوى */
@@ -98,7 +97,7 @@ button:hover {
 <h3>اختاري لون الخلفية:</h3>
 
 <select id="colorPicker">
-    <option value="">الصورة</option>
+    <option value="">خلفية الصورة</option>
     <option value="#ffc0cb">وردي</option>
     <option value="#a5d6a7">أخضر</option>
     <option value="#90caf9">أزرق فاتح</option>
@@ -155,13 +154,15 @@ button:hover {
 const colorPicker = document.getElementById("colorPicker");
 
 colorPicker.addEventListener("change", function () {
+
     if (this.value === "") {
         document.body.style.backgroundImage = 'url("Ddd.jpg")';
         document.body.style.backgroundColor = "";
     } else {
-        document.body.style.backgroundImage = "";
+        document.body.style.backgroundImage = "none";
         document.body.style.backgroundColor = this.value;
     }
+
 });
 
 </script>
