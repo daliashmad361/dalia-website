@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>متجري الإلكتروني</title>
+
+<style>
+
+/* خلفية الموقع */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("Ddd.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* صندوق المحتوى */
+.content {
+    background: rgba(255,255,255,0.85);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* العناوين */
+h2 {
+    color: #d81b60;
+}
+
+/* اختيار اللون */
+select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* الجدول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #ff69b4;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    background-color: #fff;
+    padding: 10px;
+}
+
+/* العروض */
+.offers {
+    margin: 20px;
+    text-align: center;
+}
+
+.offer {
+    background-color: #ffc0cb;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+/* زر بسيط */
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d81b60;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="content">
+
+<h2>تعريف عن نفسي</h2>
+
+<p>
+داليا أحمد زكريا 💚<br>
+طالبة في كلية العلوم الرياضية – هذا أول مشروع لي في تصميم المواقع 💻
+</p>
+
+<h3>اختاري لون الخلفية:</h3>
+
+<select id="colorPicker">
+    <option value="">الصورة</option>
+    <option value="#ffc0cb">وردي</option>
+        <option value="#a5d6a7">الأخضر
+    <option value="#90caf9">أزرق فاتح</option>
+</select>
+
+</div>
+
+<!-- المنتجات -->
+<div class="content">
+
+<h2>المنتجات والأسعار</h2>
+
+<table>
+
+<tr>
+<th>المنتج</th>
+<th>الوصف</th>
+<th>السعر</th>
+</tr>
+
+<tr>
+<td>👠 أحذية نسائية</td>
+<td>أنيقة ومريحة</td>
+<td>50 جنيه</td>
+</tr>
+
+<tr>
+<td>👚 ملابس</td>
+<td>ألوان جميلة</td>
+<td>300 جنيه</td>
+</tr>
+
+<tr>
+<td>🧣 طرح</td>
+<td>مقاسات مختلفة</td>
+<td>15 جنيه</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- العروض -->
+<div class="offers">
+
+<h2>العروض الخاصة</h2>
+
+<div class="offer">
+خصم 20% على جميع المنتجات 🎉
+</div>
+
+<div class="offer">
+عروض نهاية الأسبوع 🔥
+</div>
+
+<div class="offer">
+منتجات جديدة وصلت الآن ✨
+</div>
+
+</div>
+
+<script>
+
+const colorPicker = document.getElementById("colorPicker");
+
+colorPicker.addEventListener("change", function () {
+    document.body.style.backgroundColor = this.value;
+});
+
+</script>
+
+</body>
+</html>
