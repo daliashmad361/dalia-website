@@ -28,19 +28,16 @@ body {
     text-align: center;
 }
 
-/* العناوين */
 h2 {
     color: #d81b60;
 }
 
-/* اختيار اللون */
 select {
     padding: 10px;
     border-radius: 8px;
     border: 1px solid #ccc;
 }
 
-/* الجدول */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -58,7 +55,6 @@ td {
     padding: 10px;
 }
 
-/* العروض */
 .offers {
     margin: 20px;
     text-align: center;
@@ -71,7 +67,6 @@ td {
     border-radius: 15px;
 }
 
-/* زر بسيط */
 button {
     background-color: #ff69b4;
     color: white;
@@ -105,13 +100,12 @@ button:hover {
 <select id="colorPicker">
     <option value="">الصورة</option>
     <option value="#ffc0cb">وردي</option>
-        <option value="#a5d6a7">الأخضر
+    <option value="#a5d6a7">أخضر</option>
     <option value="#90caf9">أزرق فاتح</option>
 </select>
 
 </div>
 
-<!-- المنتجات -->
 <div class="content">
 
 <h2>المنتجات والأسعار</h2>
@@ -146,22 +140,13 @@ button:hover {
 
 </div>
 
-<!-- العروض -->
 <div class="offers">
 
 <h2>العروض الخاصة</h2>
 
-<div class="offer">
-خصم 20% على جميع المنتجات 🎉
-</div>
-
-<div class="offer">
-عروض نهاية الأسبوع 🔥
-</div>
-
-<div class="offer">
-منتجات جديدة وصلت الآن ✨
-</div>
+<div class="offer">خصم 20% على جميع المنتجات 🎉</div>
+<div class="offer">عروض نهاية الأسبوع 🔥</div>
+<div class="offer">منتجات جديدة وصلت الآن ✨</div>
 
 </div>
 
@@ -170,7 +155,13 @@ button:hover {
 const colorPicker = document.getElementById("colorPicker");
 
 colorPicker.addEventListener("change", function () {
-    document.body.style.backgroundColor = this.value;
+    if (this.value === "") {
+        document.body.style.backgroundImage = 'url("Ddd.jpg")';
+        document.body.style.backgroundColor = "";
+    } else {
+        document.body.style.backgroundImage = "";
+        document.body.style.backgroundColor = this.value;
+    }
 });
 
 </script>
